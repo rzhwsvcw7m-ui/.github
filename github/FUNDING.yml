@@ -1,0 +1,5 @@
+# 默认赞助配置（作用于账号下所有未单独配置的仓库）
+# GitHub Sponsors 大陆暂不能收款，故用 custom 指向国内赞助页与付费版
+custom:
+  - "https://ifdian.net/a/20220507Zhaoyun"
+  - "https://www.workbuddy.cn/share/asset?shareCode=Iix68LzAahj7koTQgAJI8c&sig=Wfhst5PXIxghx-Fh"
